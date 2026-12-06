@@ -1,9 +1,9 @@
 [
   {
     "timestamp": "2026-12-06 00:50:20+00:00",
-    "accuracy": 48,
-    "latitude": 37.3420704,
-    "longitude": -121.9764211,
+    "accuracy": 51,
+    "latitude": 37.3420444,
+    "longitude": -121.9764906,
     "confidence": 0
   },
   {
@@ -14,45 +14,45 @@
     "confidence": 0
   },
   {
+    "timestamp": "2026-12-06 00:50:20+00:00",
+    "accuracy": 56,
+    "latitude": 37.3420441,
+    "longitude": -121.9764819,
+    "confidence": 0
+  },
+  {
+    "timestamp": "2026-12-06 00:50:20+00:00",
+    "accuracy": 50,
+    "latitude": 37.3420341,
+    "longitude": -121.9764697,
+    "confidence": 0
+  },
+  {
+    "timestamp": "2026-12-06 00:50:20+00:00",
+    "accuracy": 47,
+    "latitude": 37.3420344,
+    "longitude": -121.9764696,
+    "confidence": 0
+  },
+  {
+    "timestamp": "2026-12-06 00:50:20+00:00",
+    "accuracy": 48,
+    "latitude": 37.3420704,
+    "longitude": -121.9764211,
+    "confidence": 0
+  },
+  {
+    "timestamp": "2026-12-06 00:50:10+00:00",
+    "accuracy": 54,
+    "latitude": 37.3420431,
+    "longitude": -121.9764887,
+    "confidence": 0
+  },
+  {
     "timestamp": "2026-12-06 00:49:10+00:00",
-    "accuracy": 52,
-    "latitude": 37.3421621,
-    "longitude": -121.9764563,
-    "confidence": 0
-  },
-  {
-    "timestamp": "2026-12-05 23:34:40+00:00",
-    "accuracy": 170,
-    "latitude": 37.3426421,
-    "longitude": -121.9752914,
-    "confidence": 0
-  },
-  {
-    "timestamp": "2026-12-05 23:34:30+00:00",
-    "accuracy": 71,
-    "latitude": 37.3431209,
-    "longitude": -121.9758347,
-    "confidence": 0
-  },
-  {
-    "timestamp": "2026-12-05 23:34:30+00:00",
-    "accuracy": 46,
-    "latitude": 37.3431195,
-    "longitude": -121.9757827,
-    "confidence": 0
-  },
-  {
-    "timestamp": "2026-12-05 23:32:50+00:00",
-    "accuracy": 69,
-    "latitude": 37.3431107,
-    "longitude": -121.9757753,
-    "confidence": 0
-  },
-  {
-    "timestamp": "2026-12-05 23:31:50+00:00",
-    "accuracy": 79,
-    "latitude": 37.3431536,
-    "longitude": -121.97578,
+    "accuracy": 51,
+    "latitude": 37.3421187,
+    "longitude": -121.9764216,
     "confidence": 0
   }
 ]
