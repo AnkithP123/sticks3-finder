@@ -1,9 +1,9 @@
 [
   {
     "timestamp": "2026-12-06 00:50:20+00:00",
-    "accuracy": 51,
-    "latitude": 37.3420444,
-    "longitude": -121.9764906,
+    "accuracy": 48,
+    "latitude": 37.3420704,
+    "longitude": -121.9764211,
     "confidence": 0
   },
   {
@@ -15,16 +15,16 @@
   },
   {
     "timestamp": "2026-12-06 00:50:20+00:00",
-    "accuracy": 56,
-    "latitude": 37.3420441,
-    "longitude": -121.9764819,
+    "accuracy": 51,
+    "latitude": 37.3420444,
+    "longitude": -121.9764906,
     "confidence": 0
   },
   {
     "timestamp": "2026-12-06 00:50:20+00:00",
-    "accuracy": 50,
-    "latitude": 37.3420341,
-    "longitude": -121.9764697,
+    "accuracy": 56,
+    "latitude": 37.3420441,
+    "longitude": -121.9764819,
     "confidence": 0
   },
   {
@@ -36,9 +36,9 @@
   },
   {
     "timestamp": "2026-12-06 00:50:20+00:00",
-    "accuracy": 48,
-    "latitude": 37.3420704,
-    "longitude": -121.9764211,
+    "accuracy": 50,
+    "latitude": 37.3420341,
+    "longitude": -121.9764697,
     "confidence": 0
   },
   {
