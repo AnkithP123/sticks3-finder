@@ -1,23 +1,37 @@
 [
   {
-    "timestamp": "2026-12-06 00:50:20+00:00",
+    "timestamp": "2026-12-07 03:57:00+00:00",
+    "accuracy": 179,
+    "latitude": 37.3807193,
+    "longitude": -122.0741172,
+    "confidence": 73
+  },
+  {
+    "timestamp": "2026-12-07 03:36:30+00:00",
+    "accuracy": 167,
+    "latitude": 37.3805524,
+    "longitude": -122.0742804,
+    "confidence": 0
+  },
+  {
+    "timestamp": "2026-12-07 03:35:20+00:00",
+    "accuracy": 124,
+    "latitude": 37.3807864,
+    "longitude": -122.0740138,
+    "confidence": 0
+  },
+  {
+    "timestamp": "2026-12-07 02:51:50+00:00",
+    "accuracy": 38,
+    "latitude": 37.3882736,
+    "longitude": -122.0864106,
+    "confidence": 0
+  },
+  {
+    "timestamp": "2026-12-07 02:29:30+00:00",
     "accuracy": 44,
-    "latitude": 37.3420473,
-    "longitude": -121.9764627,
-    "confidence": 0
-  },
-  {
-    "timestamp": "2026-12-06 00:50:20+00:00",
-    "accuracy": 56,
-    "latitude": 37.3420441,
-    "longitude": -121.9764819,
-    "confidence": 0
-  },
-  {
-    "timestamp": "2026-12-06 00:50:20+00:00",
-    "accuracy": 48,
-    "latitude": 37.3420704,
-    "longitude": -121.9764211,
+    "latitude": 37.4021876,
+    "longitude": -122.1093073,
     "confidence": 0
   },
   {
@@ -29,30 +43,16 @@
   },
   {
     "timestamp": "2026-12-06 00:50:20+00:00",
-    "accuracy": 47,
-    "latitude": 37.3420344,
-    "longitude": -121.9764696,
+    "accuracy": 56,
+    "latitude": 37.3420441,
+    "longitude": -121.9764819,
     "confidence": 0
   },
   {
     "timestamp": "2026-12-06 00:50:20+00:00",
-    "accuracy": 50,
-    "latitude": 37.3420341,
-    "longitude": -121.9764697,
-    "confidence": 0
-  },
-  {
-    "timestamp": "2026-12-06 00:50:10+00:00",
-    "accuracy": 54,
-    "latitude": 37.3420431,
-    "longitude": -121.9764887,
-    "confidence": 0
-  },
-  {
-    "timestamp": "2026-12-06 00:49:10+00:00",
-    "accuracy": 51,
-    "latitude": 37.3421187,
-    "longitude": -121.9764216,
+    "accuracy": 47,
+    "latitude": 37.3420344,
+    "longitude": -121.9764696,
     "confidence": 0
   }
 ]
