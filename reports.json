@@ -22,16 +22,16 @@
   },
   {
     "timestamp": "2026-12-07 04:18:50+00:00",
-    "accuracy": 79,
-    "latitude": 37.3809081,
-    "longitude": -122.0867898,
+    "accuracy": 100,
+    "latitude": 37.3808158,
+    "longitude": -122.0868108,
     "confidence": 0
   },
   {
     "timestamp": "2026-12-07 04:18:50+00:00",
-    "accuracy": 100,
-    "latitude": 37.3808158,
-    "longitude": -122.0868108,
+    "accuracy": 79,
+    "latitude": 37.3809081,
+    "longitude": -122.0867898,
     "confidence": 0
   },
   {
