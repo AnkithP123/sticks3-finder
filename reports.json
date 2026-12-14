@@ -1,58 +1,58 @@
 [
   {
-    "timestamp": "2026-12-13 00:55:00+00:00",
-    "accuracy": 21,
-    "latitude": 37.5048527,
-    "longitude": -121.9686965,
+    "timestamp": "2026-12-14 03:00:30+00:00",
+    "accuracy": 54,
+    "latitude": 37.5645635,
+    "longitude": -122.3228182,
     "confidence": 0
   },
   {
-    "timestamp": "2026-12-13 00:54:00+00:00",
-    "accuracy": 21,
-    "latitude": 37.5042108,
-    "longitude": -121.9681772,
+    "timestamp": "2026-12-14 03:00:20+00:00",
+    "accuracy": 73,
+    "latitude": 37.5644298,
+    "longitude": -122.3239606,
     "confidence": 0
   },
   {
-    "timestamp": "2026-12-13 00:52:50+00:00",
-    "accuracy": 19,
-    "latitude": 37.5040524,
-    "longitude": -121.9694137,
+    "timestamp": "2026-12-14 03:00:20+00:00",
+    "accuracy": 62,
+    "latitude": 37.5644245,
+    "longitude": -122.3239321,
     "confidence": 0
   },
   {
-    "timestamp": "2026-12-12 10:09:20+00:00",
-    "accuracy": 111,
-    "latitude": 37.3633065,
-    "longitude": -121.9785871,
-    "confidence": 0
-  },
-  {
-    "timestamp": "2026-12-12 10:09:10+00:00",
-    "accuracy": 109,
-    "latitude": 37.3633065,
-    "longitude": -121.9785871,
-    "confidence": 0
-  },
-  {
-    "timestamp": "2026-12-12 08:45:30+00:00",
-    "accuracy": 68,
-    "latitude": 37.36351,
-    "longitude": -121.9790205,
-    "confidence": 0
-  },
-  {
-    "timestamp": "2026-12-12 08:01:00+00:00",
+    "timestamp": "2026-12-14 02:59:20+00:00",
     "accuracy": 71,
-    "latitude": 37.3634445,
-    "longitude": -121.9790402,
+    "latitude": 37.5644488,
+    "longitude": -122.3239014,
     "confidence": 0
   },
   {
-    "timestamp": "2026-12-12 07:08:50+00:00",
-    "accuracy": 70,
-    "latitude": 37.36351,
-    "longitude": -121.9790205,
+    "timestamp": "2026-12-14 02:58:00+00:00",
+    "accuracy": 105,
+    "latitude": 37.5644265,
+    "longitude": -122.3239123,
+    "confidence": 0
+  },
+  {
+    "timestamp": "2026-12-14 02:57:00+00:00",
+    "accuracy": 98,
+    "latitude": 37.5644276,
+    "longitude": -122.3239592,
+    "confidence": 0
+  },
+  {
+    "timestamp": "2026-12-14 02:54:50+00:00",
+    "accuracy": 88,
+    "latitude": 37.5641337,
+    "longitude": -122.3238983,
+    "confidence": 0
+  },
+  {
+    "timestamp": "2026-12-14 02:53:50+00:00",
+    "accuracy": 122,
+    "latitude": 37.5639422,
+    "longitude": -122.32386,
     "confidence": 0
   }
 ]
